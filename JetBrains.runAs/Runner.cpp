@@ -86,7 +86,7 @@ Result<ExitCode> Runner::RunProcessAsUser(const Settings& settings) const
 		return Result<ExitCode>(Error(L"RunProcessAsUser", 0, ERROR_CODE_UNKOWN, L"The processes are not available."));		
 	}
 
-	// If susscess returns a result
+	// If success returns a result
 	if(!results.back().HasError())
 	{
 		return results.back();

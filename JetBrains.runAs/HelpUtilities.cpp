@@ -48,7 +48,7 @@ wstring HelpUtilities::GetHelp()
 	
 	help << endl << L"\t-p:" << ARG_PASSWORD << "\t\t- user's password, optional and empty by default.";
 	
-	help << endl << L"\t-w:" << ARG_WORKING_DIRECTORY << "\t- current directory,  optional and empty by default.";
+	help << endl << L"\t-w:" << ARG_WORKING_DIRECTORY << "\t- current directory, optional and empty by default.";
 	
 	help << endl << L"\t-b:" << ARG_EXIT_CODE_BASE << "\t- base number for exit code, optional and " << EXIT_CODE_BASE << L" by default.";
 	
@@ -67,7 +67,7 @@ wstring HelpUtilities::GetHelp()
 	help << endl << L"\t\t" << EXIT_CODE_NO_ASSIGN_PRIMARY_TOKEN_PRIV << L"\t\t\tinvoker has no SeAssignPrimaryTokenPrivilege privilege (replace a process-level token) when running under the Windows service";
     help << endl << L"\t\t" << EXIT_CODE_NO_TCB_PRIV << L"\t\t\tinvoker has no SeTcbPrivilege privilege (act as part of the operating system) when running under the Windows service";
 	
-	help << endl << L"\t-i:" << ARG_INHERITANCE_MODE << "\t- inheritance mode for the creating process, optional and \"" << INHERITANCE_MODE_AUTO << L"\" by default.";
+	help << endl << L"\t-i:" << ARG_INHERITANCE_MODE << "\t- inheritance mode for the created process, optional and \"" << INHERITANCE_MODE_AUTO << L"\" by default.";
 	help << endl << L"\t\t" << INHERITANCE_MODE_ON << L"\t\t\tenvironment variables will be inherited from a parent process";
 	help << endl << L"\t\t" << INHERITANCE_MODE_AUTO << L"\t\t\tsome environment variables will be inherited from a parent process";
 	help << endl << L"\t\t" << INHERITANCE_MODE_OFF << L"\t\t\tenvironment variables will not be inherited from a parent process";

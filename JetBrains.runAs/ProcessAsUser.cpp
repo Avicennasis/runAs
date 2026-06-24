@@ -101,7 +101,7 @@ Result<ExitCode> ProcessAsUser::Run(const Settings& settings, ProcessTracker& pr
 		return Error(L"SetSecurityDescriptorDacl");
 	}
 
-	trace < L"ProcessAsUser::Creates a new access primary token that duplicates new process's token";
+	trace < L"ProcessAsUser::Create a new access primary token that duplicates new process's token";
 	auto primaryNewUserSecurityTokenHandle = Handle(L"Primary new user security token");
 	SECURITY_ATTRIBUTES processSecAttributes = {};
 	processSecAttributes.lpSecurityDescriptor = &securityDescriptor;

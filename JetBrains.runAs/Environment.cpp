@@ -125,7 +125,7 @@ Environment Environment::Override(const Environment& baseEnvironment, const Envi
 			continue;
 		}
 		
-		// Override values when AutoOverrides all value containts a path to userProfile
+		// Override values when AutoOverrides all value contains a path to userProfile
 		if (AutoOverrides.find(name) != AutoOverrides.end() || overridedValue.find(userProfile) != wstring::npos)
 		{
 			auto prevValue = overridedEnvironment._vars[name];

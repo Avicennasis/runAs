@@ -145,7 +145,7 @@ Result<Settings> CommanLineParser::TryParse(const list<wstring>& args, ExitCode*
 			continue;
 		}
 
-		// Inherite environment
+		// Inherit environment
 		if (argNameInLowCase == L"i")
 		{		
 			if (TryGetValue(InheritanceModes, argValueInLowCase, &inheritanceMode))
@@ -188,7 +188,7 @@ Result<Settings> CommanLineParser::TryParse(const list<wstring>& args, ExitCode*
 			}			
 		}
 
-		// Selft test mode
+		// Self test mode
 		if (argNameInLowCase == L"t")
 		{			
 			selfTesting = true;
